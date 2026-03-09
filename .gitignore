@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+env/
+
+# Environment Variables
+.env
+
+# Data
+data/
+*.csv
+*.xlsx
+*.db
+
+# IDE
+.vscode/
+.idea/
