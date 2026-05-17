@@ -1,0 +1,18 @@
+Order ID,Product Name,Product Category,Price,Quantity,Order Date
+ORD001,Laptop,Electronics,1200.50,1,2026-01-15
+ORD002,Mouse,Accessories,25.00,2,2026-01-16
+ORD003,Office Chair,Furniture,349.99,1,2026-01-17
+ORD004,Keyboard,Accessories,45.00,3,2026-01-18
+ORD005,Monitor,Electronics,599.00,1,2026-01-19
+ORD006,USB Cable,Accessories,8.50,5,2026-01-20
+ORD007,Standing Desk,Furniture,899.00,1,2026-01-21
+ORD008,Webcam,Electronics,79.99,2,2026-01-22
+ORD009,Mouse Pad,Accessories,12.00,4,2026-01-23
+ORD010,Laptop,Electronics,1350.00,1,2026-01-24
+ORD011,,Electronics,199.99,1,2026-01-25
+ORD012,Headphones,Accessories,,2,2026-01-26
+ORD013,Desk Lamp,Furniture,55.00,,2026-01-27
+ORD014,Monitor Arm,,129.00,1,2026-01-28
+ORD015,Laptop,Electronics,1200.50,1,Invalid Date
+ORD002,Mouse,Accessories,25.00,2,2026-01-16
+,Phantom Item,Unknown,10.00,1,2026-02-01

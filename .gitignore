@@ -8,11 +8,9 @@ env/
 # Environment Variables
 .env
 
-# Data
-data/
-*.csv
-*.xlsx
+# Data (keep sample data tracked)
 *.db
+output/
 
 # IDE
 .vscode/
